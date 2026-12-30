@@ -1,18 +1,17 @@
 #EXTM3U url-tvg="https://0i4neux01.charandom.blog/epg/kai-epg.xml" tvg-shift="0" m3uautoload="1"
-#EXT-X-APTV-PREVIEW:FALSE
-#EXT-X-APTV-LATENCY:FALSE
 
-#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://epg.112114.xyz/logo/NHK.png" group-title="第77回 NHK紅白歌合戦",NHK G
+#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="第77回 NHK紅白歌合戦",NHK G 1
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 
-#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://epg.112114.xyz/logo/NHK.png" group-title="第77回 NHK紅白歌合戦",NHK G SUB
-https://0i4neux01.charandom.blog/stream/jp/nhk_g_sub/stream-output.m3u8?ac_tk=eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.QikTxNeyy1s3lTQHW09wJf2bMqaGZ2Izy6Pvd3HMd0hADjvdS55DFA.sck8d8hnC9gNcTCv.A_Dr07dYNfQssL4TBr3ZwofixweL7uMdNW_LNVq4xXX7rUXenLgTUOfYcLW4I85j0UlE5ltlEpUUU_qe6wn8RCTT57qqIvnwg9A0ifxobmgF-4Vk.aqhPTi03z_3OPwDFMbGKmg&mode=hls
+#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="第77回 NHK紅白歌合戦",NHK G 2
+http://caonima.898757.xyz/l/eoKAtIzCs-WTKzBTBlylS4VXf9WDrJjCTH0ymniQU-j3wiqya0xZ5HLZSEX3S2jQ/index.m3u8
 
-#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://epg.112114.xyz/logo/NHK.png" group-title="第77回 NHK紅白歌合戦",NHK G Osaka
-https://0i4neux01.charandom.blog/stream/jp/nhk_g_osaka/stream-output.m3u8?ac_tk=eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.QikTxNeyy1s3lTQHW09wJf2bMqaGZ2Izy6Pvd3HMd0hADjvdS55DFA.sck8d8hnC9gNcTCv.A_Dr07dYNfQssL4TBr3ZwofixweL7uMdNW_LNVq4xXX7rUXenLgTUOfYcLW4I85j0UlE5ltlEpUUU_qe6wn8RCTT57qqIvnwg9A0ifxobmgF-4Vk.aqhPTi03z_3OPwDFMbGKmg&mode=hls
 
-#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://epg.112114.xyz/logo/NHK.png" group-title="第77回 NHK紅白歌合戦",NHK BSP4K
-https://0i4neux01.charandom.blog/stream/jp/nhk_bsp4k/stream-output.m3u8?ac_tk=eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.QikTxNeyy1s3lTQHW09wJf2bMqaGZ2Izy6Pvd3HMd0hADjvdS55DFA.sck8d8hnC9gNcTCv.A_Dr07dYNfQssL4TBr3ZwofixweL7uMdNW_LNVq4xXX7rUXenLgTUOfYcLW4I85j0UlE5ltlEpUUU_qe6wn8RCTT57qqIvnwg9A0ifxobmgF-4Vk.aqhPTi03z_3OPwDFMbGKmg&mode=hls
+#EXTINF:-1 tvg-id="stream-08863284-c2b4-4d5b-9888-0a5832eaa302" tvg-name="NHK BSP4K JP" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6e/NHK_BSP4K_2023logo.svg" group-title="第77回 NHK紅白歌合戦",NHK BSP4K
+http://caonima.898757.xyz/l/KHz-6OTRMuRgSzcN-IbH6ue4ytATK_vd9D_Yg25gf00TX5p6VYUHdNcUBrlbemgx/index.m3u8
 
-#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://epg.112114.xyz/logo/NHK.png" group-title="第77回 NHK紅白歌合戦",NHK BS8K
-https://0i4neux01.charandom.blog/stream/jp/nhk_bs8k/stream-output.m3u8?ac_tk=eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.QikTxNeyy1s3lTQHW09wJf2bMqaGZ2Izy6Pvd3HMd0hADjvdS55DFA.sck8d8hnC9gNcTCv.A_Dr07dYNfQssL4TBr3ZwofixweL7uMdNW_LNVq4xXX7rUXenLgTUOfYcLW4I85j0UlE5ltlEpUUU_qe6wn8RCTT57qqIvnwg9A0ifxobmgF-4Vk.aqhPTi03z_3OPwDFMbGKmg&mode=hls
+#EXTINF:-1 tvg-id="stream-d3d836ef-81ad-4824-b067-2262fc39f2b4" tvg-name="NHK BS8K JP" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c0/NHK_BS8K_%282020%29.svg" group-title="第77回 NHK紅白歌合戦",NHK BS8K
+http://caonima.898757.xyz/l/YELiInmmKV6FVRkdLkFgfRWdpFhLCeFt0XYxWPVN7kit6_Vo_UY2iXXLyiSJZf78/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-773b5ed4-94d4-4c4c-9444-324a6a16a381" tvg-name="NHK World-Japan" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="第77回 NHK紅白歌合戦",NHK World-Japan
+http://caonima.898757.xyz/l/2e0BiI79iUNF0CY7A8QFJ8Wr__otr1JBmnxBYXLy7dRTRKQ4kg9GDA8nIIMw6rzj/index.m3u8
