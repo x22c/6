@@ -1,10 +1,16 @@
 #EXTM3U url-tvg="https://0i4neux01.charandom.blog/epg/kai-epg.xml" tvg-shift="0" m3uautoload="1"
 
-#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="第77回 NHK紅白歌合戦",NHK G
+#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="第77回 NHK紅白歌合戦",NHK G 1
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 
-#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="第77回 NHK紅白歌合戦",NHK G
+#EXTINF:-1,tvg-id="第77回 NHK紅白歌合戦" tvg-name="NHK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="第77回 NHK紅白歌合戦",NHK G 2
 http://caonima.898757.xyz/l/eoKAtIzCs-WTKzBTBlylS4VXf9WDrJjCTH0ymniQU-j3wiqya0xZ5HLZSEX3S2jQ/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-0ab54617-cc80-4abe-aa9e-e8acb7024b8b" tvg-name="NHK G" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="第77回 NHK紅白歌合戦",NHK G 3
+https://tv123.cc.cd/live.php?ch=1554&sid=304427d63298de652646d5152ef31ec4&exp=1798740021&sig=9455e964e10b7385d9b716da88d90baaf0030f0f1ace50d0dc947e24e71f9e7c
+
+#EXTINF:-1 tvg-id="stream-68f52aea-1b6d-40e8-a033-67bf8e8e719c" tvg-name="NHK G" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="第77回 NHK紅白歌合戦",NHK G 4
+https://tv123.cc.cd/live.php?ch=1622&sid=304427d63298de652646d5152ef31ec4&exp=1798740021&sig=133d9eb5845b5d6cfd328478677b0cca1cc15c61c90465bbdacead56b78f2131
 
 
 #EXTINF:-1 tvg-id="stream-08863284-c2b4-4d5b-9888-0a5832eaa302" tvg-name="NHK BSP4K JP" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6e/NHK_BSP4K_2023logo.svg" group-title="第77回 NHK紅白歌合戦",NHK BSP4K
